@@ -9,3 +9,4 @@
 - [x] Knowledge revision module
 - [ ] Query client to test experiment (Ongoing)
 - [ ] Incremental visual tracker (Ongoing, to be optimized & integrated)
+~~- [ ] Link multiple objects to a single reference~~
