@@ -7,5 +7,5 @@
   - [x] EM
   - [ ] PM
 - [x] Knowledge revision module
-- [ ] Query client to test experiment
+- [ ] Query client to test experiment (Ongoing)
 - [ ] Incremental visual tracker (Ongoing, to be optimized & integrated)
